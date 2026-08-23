@@ -13,3 +13,6 @@ During the cutover, we updated the database endpoint in AWS SSM Parameter Store 
 We ran smoke tests and monitored key metrics. Once everything was stable, we opened the traffic back to users.
 The replication was one-way from Azure to AWS until cutover. After successful cutover, we stopped the DMS task and made AWS RDS the primary database. We kept the Azure database as a rollback option for the next 48 hours.
 Important point is — we had already migrated and deployed the full application stack in AWS before the cutover. So during the maintenance window, we only switched the database endpoint, no code deployment was required."
+
+
+
